@@ -1,0 +1,36 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python virtual environments and uv cache
+.venv/
+venv/
+.uv-cache/
+
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Tests, coverage and code quality tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Local source material and generated FAISS index
+/documents/*.pdf
+/vectore_store/
+
+# Local logs and macOS metadata
+*.log
+.DS_Store
